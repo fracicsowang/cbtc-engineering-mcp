@@ -56,6 +56,14 @@ Merge this entry into `.vscode/mcp.json`.
 {"servers":{"cbtc":{"type":"http","url":"https://mcp.cbtcbook.com/mcp"}}}
 ```
 
+### Cline CLI
+
+```sh
+cline mcp install --transport streamable-http cbtc https://mcp.cbtcbook.com/mcp --yes
+```
+
+Cline uses the hosted server directly. No local build or environment variables are needed. If the server is unavailable, check [service status](https://mcp.cbtcbook.com/health), confirm the URL ends in `/mcp` and use Streamable HTTP. For HTTP 429, wait a minute before retrying.
+
 ### Cursor
 
 Merge the `cbtc` entry from [.mcp.json](.mcp.json) into your Cursor MCP configuration.
