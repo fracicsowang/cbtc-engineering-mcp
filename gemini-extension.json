@@ -1,0 +1,11 @@
+{
+  "name": "cbtc-engineering",
+  "description": "Compare metro signalling projects, look up public prices and calculate train headway and passenger capacity.",
+  "version": "1.0.0",
+  "mcpServers": {
+    "cbtc": {
+      "httpUrl": "https://mcp.cbtcbook.com/mcp",
+      "trust": false
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cbtc": {
+      "type": "http",
+      "url": "https://mcp.cbtcbook.com/mcp"
+    }
+  }
+}

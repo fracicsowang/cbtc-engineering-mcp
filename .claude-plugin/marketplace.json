@@ -1,0 +1,8 @@
+{
+  "name": "cbtcbook",
+  "metadata": {"description":"Read-only tools for metro research and teaching."},
+  "owner": {"name":"Chunjun Wang"},
+  "plugins": [
+    {"name":"cbtc-engineering","source":"./","description":"Metro projects, contract prices, headway and passenger capacity."}
+  ]
+}

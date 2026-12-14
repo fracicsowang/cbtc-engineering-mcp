@@ -1,0 +1,9 @@
+{
+  "name": "cbtc-engineering",
+  "version": "1.0.0",
+  "description": "Look up sourced metro signalling projects and contract prices. Estimate planning headway and passenger capacity.",
+  "author": { "name": "Chunjun Wang" },
+  "homepage": "https://cbtcbook.com/mcp/",
+  "repository": "https://github.com/fracicsowang/cbtc-engineering-mcp",
+  "keywords": ["railway", "metro", "CBTC", "transportation"]
+}
